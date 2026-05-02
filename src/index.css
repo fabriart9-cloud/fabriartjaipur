@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F9F7F2;
+  --color-beige: #F2EFE9;
+  --color-terracotta: #C97C5D;
+  --color-clay: #B08968;
+  --color-charcoal: #2C2C2C;
+  --color-sage: #94A684;
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: Lato, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-ivory)] text-[var(--color-charcoal)] font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif font-medium;
+  }
+}
+
+@layer components {
+  .luxury-link {
+    @apply relative text-[13px] font-bold uppercase tracking-[3px] transition-all duration-500 hover:text-[var(--color-terracotta)];
+  }
+
+  .luxury-link::after {
+    @apply content-[''] absolute -bottom-1 left-0 w-0 h-[1px] bg-current transition-all duration-500;
+  }
+
+  .luxury-link:hover::after,
+  .group:hover .luxury-link::after {
+    @apply w-full;
+  }
+
+  .btn-artisan {
+    @apply inline-block px-12 py-5 bg-[var(--color-charcoal)] text-white text-[11px] font-bold uppercase tracking-[4px] transition-all duration-700 hover:bg-[var(--color-terracotta)] hover:-translate-y-1;
+  }
+
+  .section-heading {
+    @apply text-4xl md:text-6xl font-serif mb-8 leading-tight;
+  }
+
+  .glass-card {
+    @apply bg-white/40 backdrop-blur-sm border border-white/20 p-8 md:p-12 transition-all duration-300 ease-in-out shadow-xl;
+  }
+}
