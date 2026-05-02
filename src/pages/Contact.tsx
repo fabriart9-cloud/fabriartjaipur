@@ -70,7 +70,7 @@ const Contact = () => {
                 <div className="w-12 h-12 rounded-full border border-black/5 flex items-center justify-center">
                   <Mail size={20} strokeWidth={1} />
                 </div>
-                <span className="text-sm font-light">fabriartjaipur@gmail.com</span>
+                <span className="text-sm font-light">kanika@fabriart.in</span>
               </div>
               <div className="flex items-center space-x-6">
                 <div className="w-12 h-12 rounded-full border border-black/5 flex items-center justify-center">
